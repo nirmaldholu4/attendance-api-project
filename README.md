@@ -199,7 +199,7 @@ Returns all attendance records for the selected date.
 Create a folder named `screenshots` in the project root and save your screenshots with the names below. GitHub will display them automatically.
 
 ### 1. Server Running
-![Server Running](screenshots/server-running.png)
+![Server Running](attendance-api/screenshots/server-running.png)
 
 ### 2. Faculty Login
 ![Faculty Registration](screenshots/Login.png)
