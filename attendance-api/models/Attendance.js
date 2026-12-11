@@ -20,7 +20,6 @@ const attendanceSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-// One attendance record per faculty member per date.
 attendanceSchema.index({ faculty: 1, dateKey: 1 }, { unique: true });
 
 module.exports = mongoose.model("Attendance", attendanceSchema);
