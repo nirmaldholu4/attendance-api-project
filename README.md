@@ -208,7 +208,7 @@ Create a folder named `screenshots` in the project root and save your screenshot
 ![Faculty Login](attendance-api/screenshots/JWT-Token.png)
 
 ### 4. Mark Attendance
-![Mark Attendance](screenshots/mark-attendance.png)
+![Mark Attendance](attendance-api/screenshots/mark-attendance.png)
 
 ### 5. Get Today's Attendance
 ![Today's Attendance](screenshots/today-attendance.png)
