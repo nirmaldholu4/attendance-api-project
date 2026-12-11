@@ -211,7 +211,7 @@ Create a folder named `screenshots` in the project root and save your screenshot
 ![Mark Attendance](attendance-api/screenshots/mark-attendance.png)
 
 ### 5. Get Today's Attendance
-![Today's Attendance](screenshots/today-attendance.png)
+![Today's Attendance](attendance-api/screenshots/today-attendance.png)
 
 ### 6. Date-Based Attendance Filter
 ![Attendance by Date](screenshots/attendance-by-date.png)
