@@ -205,7 +205,7 @@ Create a folder named `screenshots` in the project root and save your screenshot
 ![Faculty Registration](screenshots/Login.png)
 
 ### 3. Faculty Login and JWT Token
-![Faculty Login](screenshots/JWT-Token.png)
+![Faculty Login](attendance-api/screenshots/JWT-Token.png)
 
 ### 4. Mark Attendance
 ![Mark Attendance](screenshots/mark-attendance.png)
