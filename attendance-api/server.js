@@ -12,7 +12,6 @@ const auth = require("./middleware/auth");
 const app = express();
 app.use(express.json());
 
-// Convert a date to YYYY-MM-DD. If no date is supplied, use today's date.
 function getDateKey(value) {
   const date = value ? new Date(value) : new Date();
 
@@ -20,7 +19,6 @@ function getDateKey(value) {
     return null;
   }
 
-  // Use the server's local calendar date.
   const year = date.getFullYear();
   const month = String(date.getMonth() + 1).padStart(2, "0");
   const day = String(date.getDate()).padStart(2, "0");
@@ -32,8 +30,6 @@ app.get("/", (req, res) => {
   res.json({ message: "Employee Attendance API is running" });
 });
 
-// FACULTY REGISTRATION
-// Create a faculty account before testing login.
 app.post("/api/faculty/register", async (req, res) => {
   try {
     const { name, email, password } = req.body;
@@ -84,7 +80,6 @@ app.post("/api/faculty/register", async (req, res) => {
   }
 });
 
-// FACULTY LOGIN + JWT TOKEN
 app.post("/api/faculty/login", async (req, res) => {
   try {
     const { email, password } = req.body;
@@ -136,7 +131,6 @@ app.post("/api/faculty/login", async (req, res) => {
   }
 });
 
-// MARK ATTENDANCE (PROTECTED)
 app.post("/api/attendance/mark", auth, async (req, res) => {
   try {
     const { status } = req.body;
@@ -172,7 +166,6 @@ app.post("/api/attendance/mark", auth, async (req, res) => {
   }
 });
 
-// GET TODAY'S ATTENDANCE (PROTECTED)
 app.get("/api/attendance/today", auth, async (req, res) => {
   try {
     const today = getDateKey();
@@ -196,8 +189,6 @@ app.get("/api/attendance/today", auth, async (req, res) => {
   }
 });
 
-// DATE-BASED ATTENDANCE FILTER (PROTECTED)
-// Example: GET /api/attendance?date=2026-12-08
 app.get("/api/attendance", auth, async (req, res) => {
   try {
     const { date } = req.query;
@@ -233,7 +224,6 @@ app.get("/api/attendance", auth, async (req, res) => {
   }
 });
 
-// Connect MongoDB, then start server.
 mongoose
   .connect(process.env.MONGO_URI)
   .then(() => {
