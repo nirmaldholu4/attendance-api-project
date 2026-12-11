@@ -202,7 +202,7 @@ Create a folder named `screenshots` in the project root and save your screenshot
 ![Server Running](attendance-api/screenshots/server-running.png)
 
 ### 2. Faculty Login
-![Faculty Registration](screenshots/Login.png)
+![Faculty Registration](attendance-api/screenshots/Login.png)
 
 ### 3. Faculty Login and JWT Token
 ![Faculty Login](attendance-api/screenshots/JWT-Token.png)
